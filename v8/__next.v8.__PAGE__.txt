@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[14409,["/_next/static/chunks/0efl6zrlux9uy.js","/_next/static/chunks/0dqrnq-mbmi0h.js","/_next/static/chunks/00.6yffk6k8tu.js","/_next/static/chunks/0stie8qrsi2z0.js","/_next/static/chunks/0n5rn-12dzu_i.js","/_next/static/chunks/0c~z643hy8.sn.js","/_next/static/chunks/0a--3twq9hc5o.js","/_next/static/chunks/0bu4ka1cit2l9.js","/_next/static/chunks/0rkl1-4megruk.js","/_next/static/chunks/0rei063la~4rp.js","/_next/static/chunks/16rh2-bahnt3q.js"],"default"]
+3:I[15116,["/_next/static/chunks/0efl6zrlux9uy.js","/_next/static/chunks/0dqrnq-mbmi0h.js","/_next/static/chunks/00.6yffk6k8tu.js","/_next/static/chunks/0stie8qrsi2z0.js","/_next/static/chunks/0n5rn-12dzu_i.js","/_next/static/chunks/0c~z643hy8.sn.js","/_next/static/chunks/0a--3twq9hc5o.js","/_next/static/chunks/0bu4ka1cit2l9.js","/_next/static/chunks/0rkl1-4megruk.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/16rh2-bahnt3q.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Z1jwZN1wUE6VrpWG7c8ry"}
+5:null
