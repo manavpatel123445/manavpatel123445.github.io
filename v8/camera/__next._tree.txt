@@ -5,4 +5,4 @@
 :HL["/_next/static/media/f06bf9da926bae75-s.p.0pz0x0eczp58u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/fc566e733948aae3-s.p.0zmv0dryq3c.w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/assets/v2/camera-web.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"v8","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"camera","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"fxL5SKVwlSH4i0d6wQKSd"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"v8","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"camera","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"IszdYKfjeXmbvVFAFUv8Q"}
